@@ -8,7 +8,7 @@ export const siteConfig = {
   logo: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=200&auto=format&fit=crop', // Modern building facade
 
   hero: {
-    title: 'Discover Your Dream Home in Abuja',
+    title: 'Discover Your Home in Abuja',
     subtitle: 'Expert real estate services in Maitama, Wuse, Asokoro, and beyond. Buy, sell, or rent with confidence.',
     backgroundImage: 'https://images.trvl-media.com/place/275/1a6e2b92-7e9e-4609-ab6b-8a9011a046ad.jpg', // Abuja skyline / modern neighborhood
     ctaText: 'View Properties',
