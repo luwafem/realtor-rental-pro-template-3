@@ -2,8 +2,8 @@ import { motion } from 'framer-motion'
 import { siteConfig } from '../config'
 
 const WhatsAppButton = () => {
-  // Updated message for Port Harcourt property inquiries
-  const message = encodeURIComponent("Hello, I would like to enquire about premium properties in Port Harcourt.")
+  // Updated message for Abuja property inquiries
+  const message = encodeURIComponent("Hello, I would like to enquire about premium properties in Abuja.")
   const link = `https://wa.me/${siteConfig.whatsappNumber}?text=${message}`
 
   return (

@@ -1,168 +1,200 @@
 export const siteConfig = {
-  companyName: 'Anu the Landlady',
-  tagline: 'Your Trusted Landlady Across Nigeria',
-  description: 'A trusted name in property management and real estate, offering seamless rental, sale, and management services in Lagos, Ilorin, Ibadan, and beyond. Whether you need a home, tenant, or someone to care for your property, Anu has got you covered.',
-  phone: '+234 803 456 7890',
-  whatsappNumber: '2348034567890',
-  email: 'hello@anuthelandlady.com.ng',
-  logo: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=200&auto=format&fit=crop', // Replace with a warm, personal logo if available
+  companyName: 'Julz Properties',
+  tagline: 'Your Trusted Real Estate Partner in Abuja',
+  description: 'A premier real estate agency based in Abuja, offering professional property sales, rentals, and management services across Maitama, Wuse, Asokoro, Garki, and beyond. Whether you’re buying, selling, or letting, we provide expert guidance and personalized service.',
+  phone: '+234 809 876 5432',
+  whatsappNumber: '2348098765432',
+  email: 'info@julzproperties.com.ng',
+  logo: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=200&auto=format&fit=crop', // Modern building facade
 
   hero: {
-    title: 'Your Home, Our Heart',
-    subtitle: 'Rent, buy, or manage properties with a landlady who cares. Serving Lagos, Ilorin, Ibadan and beyond.',
-    backgroundImage: 'https://francispolo.com/wp-content/uploads/2020/02/lagos-hero.jpg', // A welcoming home image
-    ctaText: 'Browse Properties',
+    title: 'Discover Your Dream Home in Abuja',
+    subtitle: 'Expert real estate services in Maitama, Wuse, Asokoro, and beyond. Buy, sell, or rent with confidence.',
+    backgroundImage: 'https://images.trvl-media.com/place/275/1a6e2b92-7e9e-4609-ab6b-8a9011a046ad.jpg', // Abuja skyline / modern neighborhood
+    ctaText: 'View Properties',
     ctaLink: '/properties'
   },
 
   services: [
     {
-      id: 'property-management',
-      title: 'Property Management',
-      shortDesc: 'Stressfree management for landlords. I handle tenants, rent, and maintenance.',
-      description: 'With years of experience as a landlady, I offer full service property management: tenant sourcing, rent collection, regular inspections, and maintenance coordination. You relax, I handle the rest.',
-      image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=2070&auto=format&fit=crop',
-      price: 'From 10% monthly rent',
-      features: ['Tenant Sourcing', 'Rent Collection', '24/7 Maintenance', 'Regular Reports']
+      id: 'property-sales',
+      title: 'Property Sales',
+      shortDesc: 'Find your ideal home or investment property in Abuja.',
+      description: 'We offer a wide range of residential and commercial properties for sale in prime locations like Maitama, Asokoro, and Wuse. Our team guides you through every step of the purchasing process.',
+      image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=2070&auto=format&fit=crop', // Beautiful house
+      price: 'Negotiable',
+      features: ['Wide Selection', 'Title Verification', 'Negotiation Support', 'Legal Assistance']
     },
     {
       id: 'rentals',
-      title: 'Rental Listings',
-      shortDesc: 'Quality homes for rent in prime locations verified and ready to move in.',
-      description: 'From cosy flats in Ibadan to family houses in Lagos and modern apartments in Ilorin, I personally inspect every property to ensure it meets your standards. No agent fees just honest listings.',
-      image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=2070&auto=format&fit=crop',
-      price: 'Market rates',
-      features: ['No Hidden Fees', 'Verified Listings', 'Flexible Terms', 'Move in Support']
+      title: 'Rental Services',
+      shortDesc: 'Quality rental properties in Abuja’s most desirable neighborhoods.',
+      description: 'Whether you need a short-term apartment in Wuse or a long-term family home in Asokoro, we have verified rental options to suit your budget and preferences.',
+      image: 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?q=80&w=2070&auto=format&fit=crop', // Modern apartment interior
+      price: 'Market Rates',
+      features: ['Flexible Terms', 'Maintenance Support', 'Tenant Screening', 'Lease Management']
     },
     {
-      id: 'sales',
-      title: 'Property Sales',
-      shortDesc: 'Find your dream home or investment property with trusted guidance.',
-      description: 'Buying a home is a big step. I walk with you through every stage from searching to title verification and negotiation. Whether in Lagos, Ilorin, or Ibadan, I help you find a place you’ll love.',
-      image: 'https://images.unsplash.com/photo-1580587771525-78b9dba3b914?q=80&w=2070&auto=format&fit=crop',
-      price: 'Negotiable',
-      features: ['Wide Selection', 'Title Checks', 'Negotiation Support', 'Legal Referrals']
+      id: 'property-management',
+      title: 'Property Management',
+      shortDesc: 'Hassle‑free management for landlords in Abuja.',
+      description: 'Let us handle your property worries. From tenant sourcing to rent collection and maintenance, we ensure your investment is well taken care of.',
+      image: 'https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=2070&auto=format&fit=crop', // Office building
+      price: 'Competitive Rates',
+      features: ['Tenant Sourcing', 'Rent Collection', 'Maintenance Coordination', 'Regular Inspections']
     }
   ],
 
   testimonials: [
     {
       id: 1,
-      name: 'Mrs. Bola Adeyemi',
-      role: 'Landlord, Ikeja',
-      content: 'Anu takes care of my property like her own. Tenants are happy, rent comes on time, and I don’t worry about a thing. She’s the best landlady I’ve ever worked with.',
+      name: 'Dr. Ngozi Okonkwo',
+      role: 'Home Buyer, Maitama',
+      content: 'Julz Properties made my first home purchase in Maitama seamless and stress free. Their knowledge of the local market is unmatched.',
       rating: 5
     },
     {
       id: 2,
-      name: 'Mr. Chidi Okonkwo',
-      role: 'Tenant, Lekki',
-      content: 'I found my apartment through Anu. She was honest, helpful, and made the process smooth. I recommend her to anyone looking for a stressfree rental.',
-      rating: 5
-    },
-    {
-      id: 3,
-      name: 'Alhaja Ramat Sulaiman',
-      role: 'Home Buyer, Ilorin',
-      content: 'Buying a house in Ilorin from abroad seemed impossible until I met Anu. She handled everything, and I now own my dream home. Thank you!',
+      name: 'Alhaji Sani Mohammed',
+      role: 'Landlord, Wuse',
+      content: 'I have trusted them with managing my properties in Wuse for over two years. Professional, reliable, and always responsive.',
       rating: 5
     }
   ],
 
   social: {
-    instagram: 'https://instagram.com/anuthelandlady',
-    facebook: 'https://facebook.com/anuthelandlady',
-    twitter: 'https://twitter.com/anuthelandlady',
+    instagram: 'https://instagram.com/julzproperties',
+    facebook: 'https://facebook.com/julzproperties',
+    twitter: 'https://twitter.com/julzproperties',
   },
 
   properties: [
     {
-      id: 'lekki-3bedroom-flat',
-      name: 'Spacious 3‑Bedroom Flat',
+      id: 'maitama-5bedroom-detached',
+      name: 'Luxury 5‑Bedroom Detached Duplex',
+      type: 'Residential',
+      bedrooms: 5,
+      bathrooms: 6,
+      area: '600 sqm',
+      location: 'Maitama, Abuja',
+      price: '₦350,000,000',
+      features: ['Modern Finishes', 'Boys Quarters', 'Parking for 4 Cars', 'Fenced Yard', '24hr Security'],
+      image: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=2070&auto=format&fit=crop',
+      description: 'A stunning detached duplex in a serene neighborhood of Maitama. Features spacious living areas, en suite bedrooms, and a well equipped kitchen. Close to embassies, schools, and shopping centers.'
+    },
+    {
+      id: 'asokoro-commercial-land',
+      name: 'Prime Commercial Land',
+      type: 'Land',
+      bedrooms: 0,
+      bathrooms: 0,
+      area: '800 sqm',
+      location: 'Asokoro, Abuja',
+      price: '₦250,000,000',
+      features: ['High Traffic', 'Ready for Development', 'All Documents Verified', 'Corner Plot'],
+      image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2070&auto=format&fit=crop',
+      description: 'Excellent location in the heart of Asokoro, perfect for retail, office, or mixed use development. With all necessary approvals in place.'
+    },
+    {
+      id: 'wuse-3bedroom-apartment',
+      name: 'Spacious 3‑Bedroom Apartment',
       type: 'Residential',
       bedrooms: 3,
       bathrooms: 3,
-      area: '180 sqm',
-      location: 'Lekki Phase 1, Lagos',
-      price: '₦90,000,000',
-      features: ['Estate Security', 'Modern Kitchen', 'POP Ceilings', 'Prepaid Meter', 'Parking'],
+      area: '220 sqm',
+      location: 'Wuse 2, Abuja',
+      price: '₦95,000,000',
+      features: ['Large Compound', 'POP Ceilings', 'Tiled Floors', 'Borehole', 'Estate Security'],
       image: 'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=2070&auto=format&fit=crop',
-      description: 'A beautiful flat in a secure estate, close to shops, schools, and the beach. Perfect for a family or professional couple.'
+      description: 'Ideal for a growing family. This apartment offers generous living space, a well maintained garden, and proximity to schools and markets.'
     },
     {
-      id: 'ibadan-4bedroom-terrace',
-      name: '4‑Bedroom Terrace Duplex',
+      id: 'katampe-4bedroom-terrace',
+      name: 'Contemporary 4‑Bedroom Terrace Duplex',
       type: 'Residential',
       bedrooms: 4,
       bathrooms: 4,
-      area: '250 sqm',
-      location: 'Bodija, Ibadan',
-      price: '₦120,000,000',
-      features: ['Boys Quarters', 'Fenced Yard', 'Borehole', 'Ample Parking'],
-      image: 'https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?q=80&w=2070&auto=format&fit=crop',
-      description: 'Located in the heart of Bodija, this spacious duplex offers comfort and privacy. Walking distance to markets and schools.'
-    },
-    {
-      id: 'ilorin-5bedroom-detached',
-      name: '5‑Bedroom Detached House',
-      type: 'Residential',
-      bedrooms: 5,
-      bathrooms: 5,
-      area: '350 sqm',
-      location: 'GRA, Ilorin',
-      price: '₦150,000,000',
-      features: ['Swimming Pool', 'Staff Quarters', 'Landscaped Garden', '24hr Security'],
+      area: '400 sqm',
+      location: 'Katampe Extension, Abuja',
+      price: '₦180,000,000',
+      features: ['Swimming Pool', 'Smart Home System', 'Staff Quarters', 'Landscaped Garden', '24hr Security'],
       image: 'https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=2070&auto=format&fit=crop',
-      description: 'A luxury home in Ilorin’s GRA with a private pool and large garden. Ideal for a large family or executive.'
+      description: 'A masterpiece of contemporary design in the exclusive Katampe Extension. This home features a private swimming pool, state of the art smart home technology, lush gardens, and premium finishes throughout. Perfect for discerning buyers seeking ultimate luxury.'
     },
     {
-      id: 'lagos-commercial-space',
-      name: 'Retail Shop (Commercial)',
+      id: 'garki-2bedroom-flat',
+      name: 'Modern 2‑Bedroom Flat',
+      type: 'Residential',
+      bedrooms: 2,
+      bathrooms: 2,
+      area: '130 sqm',
+      location: 'Garki, Abuja',
+      price: '₦50,000,000',
+      features: ['Fully Fitted Kitchen', 'Balcony', 'Tiled Floors', 'Estate Security', 'Prepaid Meter'],
+      image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=2070&auto=format&fit=crop',
+      description: 'A stylish and functional flat perfect for young professionals or small families. Located in a well managed estate with reliable security, close to major shopping centers and public transport.'
+    },
+    {
+      id: 'jabi-luxury-penthouse',
+      name: 'Luxury Penthouse with Lake View',
+      type: 'Residential',
+      bedrooms: 4,
+      bathrooms: 5,
+      area: '420 sqm',
+      location: 'Jabi, Abuja',
+      price: '₦280,000,000',
+      features: ['Private Rooftop Terrace', 'Jacuzzi', 'Panoramic Views', 'Concierge Service', 'Private Lift'],
+      image: 'https://images.unsplash.com/photo-1502672023488-70e25813eb80?q=80&w=2070&auto=format&fit=crop',
+      description: 'Experience the pinnacle of urban living in this breathtaking penthouse overlooking Jabi Lake. With a private rooftop terrace, jacuzzi, and world class finishes, it offers an unmatched lifestyle in the heart of Abuja.'
+    },
+    {
+      id: 'wuse-shop-house',
+      name: 'Shop House (Commercial + Residential)',
       type: 'Commercial',
-      bedrooms: 0,
-      bathrooms: 1,
-      area: '70 sqm',
-      location: 'Ikeja Alade Market, Lagos',
-      price: '₦25,000,000',
-      features: ['High Footfall', 'Ready to Occupy', 'Storage Room'],
+      bedrooms: 2,
+      bathrooms: 2,
+      area: '280 sqm',
+      location: 'Wuse, Abuja',
+      price: '₦140,000,000',
+      features: ['Ground Floor Shop', 'Upstairs Living Quarters', 'High Foot Traffic', 'Parking Space'],
       image: 'https://images.unsplash.com/photo-1572025442646-866d16c84a54?q=80&w=2070&auto=format&fit=crop',
-      description: 'Prime retail space in a busy market. Perfect for fashion, food, or electronics business.'
+      description: 'A versatile property combining retail space on the ground floor with comfortable living quarters upstairs. Ideal for entrepreneurs who want to live and work in the same prime location. Situated on a busy street with excellent visibility.'
     },
     {
-      id: 'ibadan-land',
-      name: 'Residential Land for Sale',
+      id: 'kubwa-land',
+      name: 'Residential Land for Development',
       type: 'Land',
       bedrooms: 0,
       bathrooms: 0,
       area: '600 sqm',
-      location: 'Jericho, Ibadan',
-      price: '₦35,000,000',
+      location: 'Kubwa, Abuja',
+      price: '₦30,000,000',
       features: ['Fenced', 'Survey Approved', 'Dry Land', 'Close to Amenities'],
       image: 'https://images.unsplash.com/photo-1582408921715-4e2b2b1e4c6d?q=80&w=2070&auto=format&fit=crop',
-      description: 'Level, dry land in a developing area. Ideal for building a family home or investment.'
+      description: 'A prime piece of land in the rapidly developing Kubwa area. Perfect for building a family home or small residential development. All documents are verified and ready for transfer.'
     },
     {
-      id: 'ilorin-2bedroom-flat',
-      name: '2‑Bedroom Flat',
+      id: 'asokoro-5bedroom-duplex-pool',
+      name: '5‑Bedroom Duplex with Pool',
       type: 'Residential',
-      bedrooms: 2,
-      bathrooms: 2,
-      area: '100 sqm',
-      location: 'Tanke, Ilorin',
-      price: '₦30,000,000',
-      features: ['Tiled Floors', 'Modern Kitchen', 'Estate Security'],
-      image: 'https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=2070&auto=format&fit=crop',
-      description: 'A cozy flat in a quiet estate, perfect for a small family or young professionals. Close to university.'
+      bedrooms: 5,
+      bathrooms: 5,
+      area: '550 sqm',
+      location: 'Asokoro, Abuja',
+      price: '₦420,000,000',
+      features: ['Swimming Pool', 'Modern Kitchen', 'Play Area', 'Ample Parking', '24hr Power Supply'],
+      image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=2070&auto=format&fit=crop',
+      description: 'A stunning family home in a quiet cul de sac of Asokoro. Features include a large swimming pool, a modern open plan living area, a fully equipped kitchen, and a secure compound. Perfect for entertaining and comfortable family living.'
     }
   ],
 
   formspreeEndpoint: 'https://formspree.io/f/your-form-id',
 
   meta: {
-    title: 'Anu the Landlady | Trusted Real Estate & Property Management in Lagos, Ilorin, Ibadan',
-    description: 'Anu the Landlady offers reliable property management, rental listings, and sales across Nigeria. Rent or buy with confidence no agent fees, just a landlady you can trust.',
+    title: 'Julz Properties | Real Estate Agent in Abuja (Maitama, Wuse, Asokoro)',
+    description: 'Julz Properties offers professional real estate services in Abuja. Buy, sell, or rent properties in Maitama, Wuse, Asokoro, and beyond with a trusted local agent. Residential & commercial listings.',
     ogImage: 'https://images.unsplash.com/photo-1580048915913-4f8f5cb481c4?q=80&w=1200&auto=format&fit=crop',
-    url: 'https://anuthelandlady.com.ng',
-    twitterHandle: '@anuthelandlady'
+    url: 'https://julzproperties.com.ng',
+    twitterHandle: '@julzproperties'
   }
 };

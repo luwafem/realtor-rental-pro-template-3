@@ -25,7 +25,7 @@ const PropertyDetail = () => {
     )
   }
 
-  const whatsappMessage = encodeURIComponent(`Hello Anu, I'm interested in ${property.name} (${property.location}). Could you tell me more?`)
+  const whatsappMessage = encodeURIComponent(`Hello, I'm interested in ${property.name} (${property.location}). Could you tell me more?`)
   const whatsappLink = `https://wa.me/${siteConfig.whatsappNumber}?text=${whatsappMessage}`
 
   return (
@@ -120,7 +120,7 @@ const PropertyDetail = () => {
               {/* Refined CTA Group */}
               <div className="flex flex-col gap-4 pt-8">
                 <Link to="/contact" className="w-full bg-blue-900 text-white py-5 rounded-full text-[11px] font-bold uppercase tracking-[0.3em] text-center hover:bg-blue-800 transition-all shadow-sm">
-                  Ask Anu
+                  Inquire Now
                 </Link>
                 <a 
                   href={whatsappLink} 
